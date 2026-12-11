@@ -28,7 +28,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Mulish:wght@400;500;600;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>document.documentElement.classList.add("js")</script>
 
@@ -54,7 +54,7 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00" }
     ],
-    "employee": { "@type": "Person", "name": "Nicole Ayers", "jobTitle": "Certified Colon Hydrotherapist" }
+    "employee": { "@type": "Person", "name": "Nicole Ayers", "honorificSuffix": "DHom", "jobTitle": "Homeopath and Certified Colon Hydrotherapist" }
   }
   </script>
 </head>
@@ -79,7 +79,7 @@
           <li><a href="#experience">Your Session</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li class="nav-cta"><a class="btn btn-primary btn-sm" href="tel:6263141427">Book a Session</a></li>
+          <li class="nav-cta"><a class="btn btn-primary btn-sm" href="tel:6263141427">Make an Appointment</a></li>
         </ul>
       </nav>
     </div>
@@ -92,12 +92,14 @@
       <div class="parallax-media" data-speed="0.35" style="background-image:url('images/treatment-room.jpg')"></div>
       <div class="hero-wash"></div>
       <div class="container hero-content">
-        <img class="hero-logo reveal" src="images/iasi-logo.png" alt="iasi logo" width="220" height="244">
-        <p class="eyebrow reveal">Colon Hydrotherapy in South Pasadena</p>
-        <h1 id="hero-title" class="reveal">Feel light again,<br><em>from within.</em></h1>
-        <p class="hero-lede reveal">Gentle, open-system colon hydrotherapy in South Pasadena, guided by certified hydrotherapist Nicole Ayers in a private, serene sanctuary designed around your comfort.</p>
+        <h1 id="hero-title" class="hero-title reveal">Your journey to <br class="br-lg">wellness begins here</h1>
+        <div class="hero-brand reveal">
+          <img class="hero-logo" src="images/iasi-logo.png" alt="iasi logo" width="220" height="244">
+          <p class="hero-service">Colon Hydrotherapy</p>
+        </div>
+        <p class="hero-tagline reveal">Where Digestive Health <br class="br-lg">Meets Whole-Body Wellness</p>
         <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="tel:6263141427">Book Your Session</a>
+          <a class="btn btn-primary" href="tel:6263141427">Make an Appointment</a>
           <a class="btn btn-ghost" href="#experience">What to Expect</a>
         </div>
       </div>
@@ -137,24 +139,7 @@
           <blockquote class="pull">&ldquo;Healing is not just about alleviating symptoms, but about returning the body to its natural state of flow and vitality.&rdquo;</blockquote>
         </div>
         <div class="split-b">
-          <p class="lead reveal">Welcome to <strong>iasi</strong>, a sanctuary dedicated to digestive health and holistic wellness. Under the expert care of <strong>Nicole Ayers</strong>, we provide a safe, discreet, and serene environment for colon hydrotherapy in South Pasadena.</p>
-          <div class="pillars">
-            <article class="pillar reveal">
-              <span class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.5 4.2 6 7.5 6 10.5a6 6 0 01-12 0C6 10.5 8.5 7.2 12 3z"/><path d="M9.5 14a2.5 2.5 0 002.5 2.5"/></svg></span>
-              <h3>Purification</h3>
-              <p>Gentle cleansing with purified, temperature-controlled water to support healthy digestive function.</p>
-            </article>
-            <article class="pillar reveal">
-              <span class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg></span>
-              <h3>Restoration</h3>
-              <p>Supporting your body&rsquo;s innate ability to find its natural rhythm and rebalance itself.</p>
-            </article>
-            <article class="pillar reveal">
-              <span class="pillar-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
-              <h3>Renewal</h3>
-              <p>Personalized, respectful care that leaves you feeling informed, supported, and refreshed.</p>
-            </article>
-          </div>
+          <p class="lead reveal">Welcome to <strong>iasi</strong>, your personal haven dedicated to digestive health and holistic wellness. Under the expert care of <strong>Nicole Ayers, DHom</strong>, iasi provides a safe, discreet, and serene environment for colon hydrotherapy sessions.</p>
         </div>
       </div>
     </section>
@@ -173,11 +158,9 @@
         </figure>
 
         <div class="about-copy">
-          <p class="eyebrow reveal">Meet Your Hydrotherapist</p>
-          <h2 id="about-title" class="reveal">Nicole Ayers</h2>
-          <p class="role reveal">Doctor of Homeopathy &middot; Certified Colon Hydrotherapist</p>
-
-          <p class="lead reveal">Born and raised in the San Gabriel Valley, Nicole found her calling in natural healing, first as a Doctor of Homeopathy and now as a Colon Hydrotherapist. Her new wellness center is now open in the City of South Pasadena.</p>
+          <p class="eyebrow reveal">Meet Your Colon Hydrotherapist</p>
+          <h2 id="about-title" class="reveal">Nicole Ayers, DHom</h2>
+          <p class="lead reveal">Born and raised in the San Gabriel Valley, Nicole found her calling in natural healing, first as a Homeopath and now as a Colon Hydrotherapist. Her new wellness center is now open in the City of South Pasadena.</p>
 
           <div class="bio reveal" id="bio-more" data-collapsed="true">
             <p>After graduating from the University of Southern California in 2010, Nicole focused on learning about natural remedies in the field of holistic care. After journeying through conventional paths of natural remedies, she discovered her passion for Homeopathy.</p>
@@ -202,11 +185,11 @@
       <div class="mission-wash"></div>
       <div class="container mission-inner">
         <div class="mission-card reveal">
-          <p class="eyebrow">Our Mission</p>
-          <h2 id="mission-title" class="sr-only">Our Mission</h2>
+          <p class="eyebrow">My Mission</p>
+          <h2 id="mission-title" class="sr-only">My Mission</h2>
           <p class="mission-text">&ldquo;At iasi, my mission as your certified colon hydrotherapist through the International Association for Colon Hydrotherapy (I-ACT) is to provide safe, gentle, and professional colon hydrotherapy services that support digestive health and overall wellness.&rdquo;</p>
           <p class="mission-sub">I am committed to creating a comfortable, respectful environment where clients feel informed, supported, and empowered in the journey toward better health, and to ensuring each client receives personalized care.</p>
-          <p class="signature">Nicole Ayers</p>
+          <p class="signature">Nicole Ayers<span class="cred">, DHom</span></p>
         </div>
       </div>
     </section>
@@ -215,7 +198,7 @@
     <section class="section libbe" id="libbe" aria-labelledby="libbe-title">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">The Equipment</p>
+          <p class="eyebrow">The Device</p>
           <h2 id="libbe-title">The LIBBE <em>open system</em></h2>
           <p class="section-intro">Gentle by design, and built for your safety, comfort, and dignity.</p>
         </header>
@@ -257,19 +240,15 @@
           <ol class="steps">
             <li class="reveal">
               <span class="step-n">01</span>
-              <div><h3>Call to connect</h3><p>Sessions are reserved by appointment only. Call Nicole to ask questions and find a time that suits you.</p></div>
+              <div><h3>Call to connect</h3><p>Appointments are arranged directly through Nicole. Please reach out with any questions or to reserve your time.</p></div>
             </li>
             <li class="reveal">
               <span class="step-n">02</span>
-              <div><h3>Settle into your private suite</h3><p>A tranquil treatment room with private en-suite facilities, prepared just for you.</p></div>
+              <div><h3>Settle into your private suite</h3><p>A calm treatment room prepared just for you.</p></div>
             </li>
             <li class="reveal">
               <span class="step-n">03</span>
               <div><h3>Relax while gravity does the work</h3><p>Recline comfortably on the LIBBE system as purified, warm water flows gently. Nicole monitors your session, and you stay in control.</p></div>
-            </li>
-            <li class="reveal">
-              <span class="step-n">04</span>
-              <div><h3>Leave feeling refreshed</h3><p>Take a quiet moment for yourself before returning to your day, feeling lighter and cared for.</p></div>
             </li>
           </ol>
         </div>
@@ -280,20 +259,6 @@
           </div>
           <figcaption>Attentive, one-on-one care in every session.</figcaption>
         </figure>
-      </div>
-    </section>
-
-    <!-- ============ SANCTUARY (PARALLAX) ============ -->
-    <section class="sanctuary parallax" id="sanctuary" aria-labelledby="sanct-title">
-      <div class="parallax-media" data-speed="0.4" style="background-image:url('images/treatment-room.jpg');background-position:center 70%"></div>
-      <div class="sanctuary-wash"></div>
-      <div class="container">
-        <div class="sanctuary-card reveal">
-          <p class="eyebrow">The Sanctuary</p>
-          <h2 id="sanct-title">Designed for <em>serenity</em></h2>
-          <p>A tranquil environment thoughtfully curated for your absolute comfort and privacy. Our South Pasadena colon hydrotherapy suite features private en-suite facilities, premium specialized equipment, and a calming atmosphere inspired by nature&rsquo;s elements.</p>
-          <a class="btn btn-primary" href="tel:6263141427">Reserve Your Visit</a>
-        </div>
       </div>
     </section>
 
@@ -324,10 +289,10 @@
           </details>
           <details class="reveal">
             <summary>Who will be caring for me?</summary>
-            <p>Nicole Ayers, a Doctor of Homeopathy and colon hydrotherapist certified through the International Association for Colon Hydrotherapy (I-ACT). Every session is personal and one-on-one.</p>
+            <p>Nicole Ayers, a Homeopath and Colon Hydrotherapist certified through the International Association for Colon Hydrotherapy (I-ACT). Every session is personal and one-on-one.</p>
           </details>
           <details class="reveal">
-            <summary>How do I book?</summary>
+            <summary>How do I make an appointment?</summary>
             <p>Colon hydrotherapy sessions at our South Pasadena wellness center are reserved by appointment only. Call <a href="tel:6263141427">(626) 314-1427</a> during wellness center hours: Monday to Friday, 9:00 AM to 7:00 PM, and Saturday, 10:00 AM to 4:00 PM.</p>
           </details>
           <details class="reveal">
@@ -351,10 +316,10 @@
 
         <div class="contact-grid">
           <div class="contact-card reveal">
-            <h3>Nicole Ayers</h3>
+            <h3>Nicole Ayers, DHom</h3>
             <p class="role">Certified Colon Hydrotherapist</p>
             <a class="phone" href="tel:6263141427">(626) 314-1427</a>
-            <a class="btn btn-primary btn-block" href="tel:6263141427">Call to Book</a>
+            <a class="btn btn-primary btn-block" href="tel:6263141427">Call to Make an Appointment</a>
             <address>
               1941 Huntington Dr. Suite E<br>
               South Pasadena, CA 91030
@@ -404,7 +369,7 @@
   <div class="mobile-cta" aria-hidden="false">
     <a href="tel:6263141427" class="btn btn-primary btn-block">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
-      Call to Book &middot; (626) 314-1427
+      Call to Make an Appointment
     </a>
   </div>
 

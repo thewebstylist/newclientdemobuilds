@@ -113,6 +113,7 @@ def build_css():
     resets = f"""/* ---- WordPress embed: neutralize theme styles inside the block ---- */
 {SCOPE} p, {SCOPE} li, {SCOPE} dt, {SCOPE} dd, {SCOPE} address, {SCOPE} figcaption, {SCOPE} span, {SCOPE} small, {SCOPE} strong, {SCOPE} em {{ color: inherit; font-family: inherit; font-size: inherit; line-height: inherit; letter-spacing: inherit; }}
 {SCOPE} h1, {SCOPE} h2, {SCOPE} h3 {{ text-transform: none; }}
+{SCOPE} p, {SCOPE} li, {SCOPE} dt, {SCOPE} dd, {SCOPE} address, {SCOPE} figcaption {{ text-transform: none; }}
 {SCOPE} img {{ border: 0; box-shadow: none; border-radius: 0; max-width: 100%; }}
 {SCOPE} button {{ text-transform: none; box-shadow: none; }}
 {SCOPE} a {{ box-shadow: none; text-decoration-style: solid; }}
